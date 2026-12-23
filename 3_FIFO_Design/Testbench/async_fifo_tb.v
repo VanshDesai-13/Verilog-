@@ -50,7 +50,7 @@
    end
    @(negedge rd_clk);
    rd_en=0;
-   $display("After 8 write operations: empty= %b (Expected=1)",empty);
+    $display("After 8 read operations: empty= %b (Expected=1)",empty);
    
    // Wrap around check (Four more data written)
    repeat(4) @(posedge wr_clk); // Wait for syncing rd_ptr with wr_clk
